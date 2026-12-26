@@ -1,0 +1,71 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    min-height:100vh;
+    display: grid;
+    place-items: center;
+    background-image: url(background_img2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family:"Open Sans", "Helvetica Neue", sans-serif;
+    font-weight: bold;
+    text-align: center;
+    color: #111827;
+  }
+  
+  .app {
+    width: min(94vw, 820px);
+    min-height: 80vh;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 16px;
+  }
+  
+  h1 {
+    margin: 10px 0;
+  }
+  
+  h2 {
+    font-size: 50px;
+    margin: 0 0 20px;
+  }
+  
+  .controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+  
+  button {
+    border: none;
+    padding: 10px 16px;
+    color: #ffffff;
+    font-weight: bold;
+    width: 200px;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:focus-visible {
+    outline: 3px solid #111827;
+    outline-offset: 2px;
+  }
+  
+  #increment-btn {
+    background: black;
+  }
+  
+  #save-btn {
+    background: rgb(23, 2, 157);
+  }
+  
+  #save-el {
+    margin-top: 16px;
+  }
